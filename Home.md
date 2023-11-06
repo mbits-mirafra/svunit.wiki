@@ -11,7 +11,7 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |1.|[Installation and Setup steps](https://github.com/mbits-mirafra/svunit/wiki/01.-Installation-and-Setup-steps)|
 |2.|[Understand more about svUnit and usage](https://github.com/mbits-mirafra/svunit/wiki/02.-Understand-more-about-SVUnit-and-Usage)|
 |3.|[svUnit project examples](https://github.com/mbits-mirafra/svunit/wiki/03.-SVUnit-project-examples)|
-|4.|[How to write and run examples](https://github.com/mbits-mirafra/axi4_avip/wiki/5.4-How-to-write-and-run-examples)|
+|4.|[How to write and run examples](https://github.com/mbits-mirafra/svunit/wiki/04.-How-to-write-and-run-examples)|
 
 
 
