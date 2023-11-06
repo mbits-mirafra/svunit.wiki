@@ -39,6 +39,7 @@
   * [UVM_report_mock](https://github.com/mbits-mirafra/axi4_avip/issues/67)
   * [UVM_report_mock - More use cases](https://github.com/mbits-mirafra/axi4_avip/issues/89)
   * [Check the remaining examples from SVUnit section](https://github.com/mbits-mirafra/axi4_avip/issues/32)
+  * [Advanced UVM examples](https://github.com/mbits-mirafra/axi4_avip/issues/42)
 
 * [04. How to write and run examples](https://github.com/mbits-mirafra/svunit/wiki/04.-How-to-write-and-run-examples)
   * [Basic example](https://github.com/mbits-mirafra/axi4_avip/issues/22)
