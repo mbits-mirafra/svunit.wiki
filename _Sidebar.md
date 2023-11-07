@@ -3,7 +3,11 @@
   * [Errors while getting the setup](https://github.com/mbits-mirafra/axi4_avip/issues/68)
   * [Install SVUnit in common tools area](https://github.com/mbits-mirafra/axi4_avip/issues/73)
 
-* [02. Understand more about SVUnit and usage](https://github.com/mbits-mirafra/svunit/wiki/02.-Understand-more-about-SVUnit-and-Usage)
+* [02. Write and run using EDA playground](https://github.com/mbits-mirafra/svunit/wiki/05.-Write-and-Run-using-EDA-playground)
+  * [How to write and run unit tests using edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/88)
+  * [How to get started with unit testing - Your FIRST unit_test](https://github.com/mbits-mirafra/axi4_avip/issues/25)
+
+* [03. Understand more about SVUnit and usage](https://github.com/mbits-mirafra/svunit/wiki/02.-Understand-more-about-SVUnit-and-Usage)
   * [Structure](https://github.com/mbits-mirafra/axi4_avip/issues/37)
   * [Create unit test Template](https://github.com/mbits-mirafra/axi4_avip/issues/38)
   * [More information of -out](https://github.com/mbits-mirafra/axi4_avip/issues/69)
@@ -21,7 +25,7 @@
   * [Check different verbosity levels using the command line](https://github.com/mbits-mirafra/axi4_avip/issues/77)
   * [Learn about two Perl files create_testrunner.pl and create_testsuite.pl](https://github.com/mbits-mirafra/axi4_avip/issues/84)
 
-* [03. SVUnit project examples](https://github.com/mbits-mirafra/svunit/wiki/03.-SVUnit-project-examples)
+* [04. SVUnit project examples](https://github.com/mbits-mirafra/svunit/wiki/03.-SVUnit-project-examples)
   * [Document the steps related to the "example" folder](https://github.com/mbits-mirafra/axi4_avip/issues/58)
   * [Follow the examples folder and run a simple test](https://github.com/mbits-mirafra/axi4_avip/issues/57)
   * [Classes/mock example](https://github.com/mbits-mirafra/axi4_avip/issues/33)
@@ -42,7 +46,7 @@
   * [Check the remaining examples from SVUnit section](https://github.com/mbits-mirafra/axi4_avip/issues/32)
   * [Advanced UVM examples](https://github.com/mbits-mirafra/axi4_avip/issues/42)
 
-* [04. How to write and run examples](https://github.com/mbits-mirafra/svunit/wiki/04.-How-to-write-and-run-examples)
+* [05. How to write and run examples](https://github.com/mbits-mirafra/svunit/wiki/04.-How-to-write-and-run-examples)
   * [Basic example](https://github.com/mbits-mirafra/axi4_avip/issues/22)
   * [How to choose specific unit_test to run from a group of unit_tests](https://github.com/mbits-mirafra/axi4_avip/issues/52)
   * [Same folder has UUT(2 functions) and more than one unit_test files (for the same UUT)](https://github.com/mbits-mirafra/axi4_avip/issues/50)
@@ -50,7 +54,3 @@
   * [Source and unit_test separate folders](https://github.com/mbits-mirafra/axi4_avip/issues/51)
   * [How to run more than one testcase (each testcase has multiple tests)](https://github.com/mbits-mirafra/axi4_avip/issues/87)
   * [How to automatically choose unit test to run based on the UUT changed](https://github.com/mbits-mirafra/axi4_avip/issues/86)
-
-* [05. Write and run using EDA playground](https://github.com/mbits-mirafra/svunit/wiki/05.-Write-and-Run-using-EDA-playground)
-  * [How to write and run unit tests using edaplayground](https://github.com/mbits-mirafra/axi4_avip/issues/88)
-  * [How to get started with unit testing - Your FIRST unit_test](https://github.com/mbits-mirafra/axi4_avip/issues/25)
