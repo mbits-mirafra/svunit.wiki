@@ -43,6 +43,7 @@
   * [UVM_express](https://github.com/mbits-mirafra/axi4_avip/issues/66)
   * [UVM_report_mock](https://github.com/mbits-mirafra/axi4_avip/issues/67)
   * [UVM_report_mock - More use cases](https://github.com/mbits-mirafra/axi4_avip/issues/89)
+  * [Understanding more about mock_package](https://github.com/mbits-mirafra/axi4_avip/issues/78)
   * [Check the remaining examples from SVUnit section](https://github.com/mbits-mirafra/axi4_avip/issues/32)
   * [SVUnit - SVMock Framework](https://github.com/mbits-mirafra/axi4_avip/issues/82)
   * [Advanced UVM examples](https://github.com/mbits-mirafra/axi4_avip/issues/42)
