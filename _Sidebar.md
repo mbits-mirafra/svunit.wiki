@@ -20,6 +20,7 @@
   * [Unit Testing UVM components](https://github.com/mbits-mirafra/axi4_avip/issues/45)
   * [Running Unit Test](https://github.com/mbits-mirafra/axi4_avip/issues/46)
   * [Simulator Output](https://github.com/mbits-mirafra/axi4_avip/issues/47)
+  * [Enable generation of waveforms for modules](https://github.com/mbits-mirafra/axi4_avip/issues/85)
   * [How to run regression](https://github.com/mbits-mirafra/axi4_avip/issues/54)
   * [How to run a single test within a test_unit](https://github.com/mbits-mirafra/axi4_avip/issues/55)
   * [How to pass more then one MACRO using -define option](https://github.com/mbits-mirafra/axi4_avip/issues/80)
