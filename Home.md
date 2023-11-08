@@ -26,3 +26,5 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |5.|[SVUnit - UVM usage articles]()|
 |6.|[SVUnit - legacy UVM code unit testing]()|
 |7.|[SVUnit - Go through the Verification academy course]()|
+|8.|[Support package_unit test creation]()|
+|9.|[UVM Express]()|
