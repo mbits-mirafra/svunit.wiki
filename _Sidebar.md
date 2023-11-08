@@ -54,3 +54,5 @@
   * [Source and unit_test separate folders](https://github.com/mbits-mirafra/axi4_avip/issues/51)
   * [How to run more than one testcase (each testcase has multiple tests)](https://github.com/mbits-mirafra/axi4_avip/issues/87)
   * [How to automatically choose unit test to run based on the UUT changed](https://github.com/mbits-mirafra/axi4_avip/issues/86)
+
+* [06. Pending Tasks](https://github.com/mbits-mirafra/svunit/wiki/Pending-Tasks)
