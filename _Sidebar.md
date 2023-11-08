@@ -61,3 +61,12 @@
   * [How to automatically choose unit test to run based on the UUT changed](https://github.com/mbits-mirafra/axi4_avip/issues/86)
 
 * [06. Pending Tasks](https://github.com/mbits-mirafra/svunit/wiki/06.-Pending-Tasks)
+  * [Use SVUnit for unit-level testing](https://github.com/mbits-mirafra/axi4_avip/issues/19)
+  * [Have the banner like SVUnit displays while using their tool. Have your name, org and how to contact]()
+  * [Use of Unit level testing in Verification](https://github.com/mbits-mirafra/axi4_avip/issues/23)
+  * [SVUnit - UVM usage articles]()
+  * [SVUnit - legacy UVM code unit testing]()
+  * [SVUnit - Go through the Verification Academy course]()
+  * [Support package_unit test creation]()
+  * [UVM Express]()
+  * [Use of SVAUnit for assertions verification](https://github.com/mbits-mirafra/axi4_avip/issues/43)
