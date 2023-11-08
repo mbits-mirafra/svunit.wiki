@@ -12,6 +12,7 @@
   * [Create unit test Template](https://github.com/mbits-mirafra/axi4_avip/issues/38)
   * [More information of -out](https://github.com/mbits-mirafra/axi4_avip/issues/69)
   * [Best practices for naming the unit tests](https://github.com/mbits-mirafra/axi4_avip/issues/56)
+  * [Unit testing - Coding Guidelines](https://github.com/mbits-mirafra/axi4_avip/issues/40)
   * [Create vim abbreviation for writing unit test descriptions](https://github.com/mbits-mirafra/axi4_avip/issues/76)
   * [Writing unit test](https://github.com/mbits-mirafra/axi4_avip/issues/44)
   * [Reporting macros.](https://github.com/mbits-mirafra/axi4_avip/issues/70)
