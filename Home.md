@@ -10,9 +10,9 @@ We may infer a much higher quality design or testbench overall by first confirmi
 |:-----------|:-----------------|
 |1.|[Installation and Setup steps](https://github.com/mbits-mirafra/svunit/wiki/01.-Installation-and-Setup-steps)|
 |2.|[Write and run using EDA playground](https://github.com/mbits-mirafra/svunit/wiki/02.-Write-and-Run-using-EDA-playground)|
-|3.|[Understand more about svUnit and usage](https://github.com/mbits-mirafra/svunit/wiki/02.-Understand-more-about-SVUnit-and-Usage)|
-|4.|[SVUnit project examples](https://github.com/mbits-mirafra/svunit/wiki/03.-SVUnit-project-examples)|
-|5.|[How to write and run examples](https://github.com/mbits-mirafra/svunit/wiki/04.-How-to-write-and-run-examples)|
+|3.|[Understand more about svUnit and usage](https://github.com/mbits-mirafra/svunit/wiki/03.-Understand-more-about-SVUnit-and-Usage)|
+|4.|[SVUnit project examples](https://github.com/mbits-mirafra/svunit/wiki/04.-SVUnit-project-examples)|
+|5.|[How to write and run examples](https://github.com/mbits-mirafra/svunit/wiki/05.-How-to-write-and-run-examples)|
 |6.|[Pending Tasks](https://github.com/mbits-mirafra/svunit/wiki/Pending-Tasks)|
 
 
